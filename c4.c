@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    printf("Hello ，this is B1 branch!\n");
+    printf("This is B1 and C4 merged version\n");
     return 0;
 }
